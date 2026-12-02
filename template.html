@@ -109,6 +109,11 @@
       font-size:12px;color:#666;text-align:center;padding:7px}
   }
 </style>
+<style>
+.apptteul-policies { display: flex; width: 100%; box-sizing: border-box; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 3px 12px; padding: 9px 2px; margin-top: 8px; font: inherit; font-size: 13px; line-height: 1.55; color: #49606a; }
+.apptteul-policies a { color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.apptteul-policies a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+</style>
 </head>
 <body>
 <div id="app">
@@ -120,7 +125,13 @@
     <div id="filters"></div>
     <div id="search"><input id="q" placeholder="장소·이유·태그 검색 (예: 도서관, 공원, 분식, 카페)"/></div>
     <div id="list"></div>
-    <div id="foot">오류 수정신고 · <a href="mailto:ssamcoder@gmail.com">ssamcoder@gmail.com</a></div>
+    <div id="foot">오류 수정신고 · <a href="mailto:ssamcoder@gmail.com">ssamcoder@gmail.com</a>
+<div class="apptteul-policies" data-apptteul-footer="shindapkidsmap" role="navigation" aria-label="앱 운영 및 정책">
+    <span><a href="https://apptteul.vercel.app/" target="_blank" rel="noopener noreferrer">앱뜰</a>의 교육용 앱</span>
+    <a href="https://apptteul.vercel.app/policies/shindapkidsmap/privacy" target="_blank" rel="noopener noreferrer">개인정보 처리방침</a>
+    <a href="https://apptteul.vercel.app/policies/shindapkidsmap/terms" target="_blank" rel="noopener noreferrer">이용약관</a>
+  </div>
+</div>
   </div>
   <div id="map">
     <button id="sideToggle" onclick="toggleSide()">☰ 목록</button>
